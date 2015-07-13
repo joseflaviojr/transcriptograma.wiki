@@ -82,4 +82,4 @@ Para ordenar por 10h cada matriz do diretório corrente:
 
 To order by 10 hours each matrix of the current directory:
 
-    Experimento.sh "*.csv" 1200 30 1 Cla
+    sudo Experimento.sh "*.csv" 1200 30 1 Cla
