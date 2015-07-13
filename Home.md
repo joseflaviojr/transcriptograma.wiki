@@ -77,9 +77,10 @@ Gerar matriz de adjacências da rede:
 Generate adjacency matrix of the network:
 
     MatrizAdjacencias.sh rede.txt nao tab
-    
-    _rede.txt.matriz.csv_
-    _rede.txt.nomes.txt_
+
+> Saída / Out:
+> rede.txt.matriz.csv
+> rede.txt.nomes.txt
 
 Para ordenar por 10h cada matriz do diretório corrente:
 
@@ -87,8 +88,8 @@ To order by 10 hours each matrix of the current directory:
 
     sudo Experimento.sh "*.csv" 1200 30 1 Cla
     
-    _rede.txt.matriz.csv.CLA[1].txt_
-    _rede.txt.matriz.csv.CLA[1].estat.txt_
+    rede.txt.matriz.csv.CLA[1].txt
+    rede.txt.matriz.csv.CLA[1].estat.txt
 
 Para gerar imagens (.png) de cada ordenamento (diretório corrente):
 
@@ -96,6 +97,6 @@ To generate images (.png) of each ordering (current directory):
 
     GerarImagensDeExperimento.sh .
     
-    _rede.txt.matriz.csv_IMAGENS/CLA/0001/*.png_
-    _rede.txt.matriz.csv.CLA[1].ordem.txt_
-    _rede.txt.matriz.csv.CLA[1].disp.txt_
+    rede.txt.matriz.csv_IMAGENS/CLA/0001/*.png
+    rede.txt.matriz.csv.CLA[1].ordem.txt
+    rede.txt.matriz.csv.CLA[1].disp.txt
