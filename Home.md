@@ -72,6 +72,14 @@ Formato do arquivo de rede / Network file format (rede.txt):
     genex    geney
     ...
 
-Matriz de adjacências / Adjacency matrix:
+Gerar matriz de adjacências da rede:
+
+Generate adjacency matrix of the network:
 
     MatrizAdjacencias.sh rede.txt nao tab
+
+Para ordenar por 10h cada matriz do diretório corrente:
+
+To order by 10 hours each matrix of the current directory:
+
+    Experimento.sh "*.csv" 1200 30 1 Cla
