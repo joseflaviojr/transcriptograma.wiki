@@ -36,3 +36,15 @@ Compilar Java (opcional) / Compile Java (optional):
 
     cd $TRANSCRIPTOGRAMA/Java
     gradle jar
+
+##Ordenamento de Redes de Proteínas / Protein Network Ordering
+
+Formato do arquivo da rede / Network file format (rede.txt):
+
+    gene1    gene2
+    genex    geney
+    ...
+
+Matriz de adjacências / Adjacency matrix:
+
+    MatrizAdjacencias.sh rede.txt nao tab
