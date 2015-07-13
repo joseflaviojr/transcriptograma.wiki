@@ -78,9 +78,7 @@ Generate adjacency matrix of the network:
 
     MatrizAdjacencias.sh rede.txt nao tab
 
-> Saída / Out:
-> rede.txt.matriz.csv
-> rede.txt.nomes.txt
+> Saída / Out: rede.txt.matriz.csv, rede.txt.nomes.txt
 
 Para ordenar por 10h cada matriz do diretório corrente:
 
