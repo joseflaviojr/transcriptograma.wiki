@@ -37,6 +37,33 @@ Compilar Java (opcional) / Compile Java (optional):
     cd $TRANSCRIPTOGRAMA/Java
     gradle jar
 
+##Comandos disponíveis / Available commands
+
+Execute-os sem argumentos para obter detalhes.
+
+Run them without arguments for details.
+
+    ConverterNomesParaNumeros.sh
+    ConverterNumerosParaNomes.sh
+    Estatistica.sh
+    Experimento.sh
+    GerarGrafico.sh
+    GerarImagem.sh
+    GerarImagensDeExperimento.sh
+    Inverter.sh
+    MatrizAdjacencias.sh
+    ModularidadeDensidade.sh
+    ModularidadeJanela.sh
+    Normalizar.sh
+    OrdenamentoVisual.sh
+    OrganizarTabela.sh
+    PosicaoMedia.sh
+    SelecionarLinhas.sh
+    SepararModulosColoridos.sh
+    Traduzir.sh
+    Transcriptograma.sh
+    Transpor.sh
+
 ##Ordenamento de Redes de Proteínas / Protein Network Ordering
 
 Formato do arquivo de rede / Network file format (rede.txt):
