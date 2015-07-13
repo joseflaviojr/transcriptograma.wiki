@@ -83,3 +83,9 @@ Para ordenar por 10h cada matriz do diretório corrente:
 To order by 10 hours each matrix of the current directory:
 
     sudo Experimento.sh "*.csv" 1200 30 1 Cla
+
+Para gerar imagens (.png) de cada ordenamento (diretório corrente):
+
+To generate images (.png) of each ordering (current directory):
+
+    GerarImagensDeExperimento.sh .
