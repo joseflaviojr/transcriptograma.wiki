@@ -105,3 +105,26 @@ Ordenamento final / Final ordering:
     ConverterNumerosParaNomes.sh "rede.txt.matriz.csv.CLA[1].ordem.txt" "rede.txt.nomes.txt" > rede.txt.ordenamento.txt
     
     rede.txt.ordenamento.txt
+
+##Transcriptograma / Transcriptogram
+
+Primeiro, calcula-se a modularidade por janela do ordenamento escolhido:
+
+First, the window modularity is calculated by the chosen ordering:
+
+    ModularidadeJanela.sh "rede.txt.matriz.csv" "rede.txt.matriz.csv.CLA[1].ordem.txt" 251 > rede.txt.modjanela.txt
+    
+    rede.txt.modjanela.txt
+
+Segundo, formata-se a expressão gênica temporal obtida com microarray ou outra tecnologia:
+
+Second, format the temporal gene expression obtained from microarray or other technology:
+
+    10157_at    41.3    33.8    28.5
+    10158_at    1496    544.7   429.5
+    10159_at    63.9    133     140.5
+    ...
+
+Terceiro, traduzir, se necessário, os nomes dos genes para o padrão utilizado na construção da rede (comando `Traduzir.sh`).
+
+Third, translate, if necessary, the names of the genes to the standard used in the network building (`Traduzir.sh` command).
