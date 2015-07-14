@@ -112,9 +112,9 @@ Primeiro, calcula-se a modularidade por janela do ordenamento escolhido:
 
 First, the window modularity is calculated by the chosen ordering:
 
-    ModularidadeJanela.sh "rede.txt.matriz.csv" "rede.txt.matriz.csv.CLA[1].ordem.txt" 251 > rede.txt.modjanela.txt
+    ModularidadeJanela.sh "rede.txt.matriz.csv" "rede.txt.matriz.csv.CLA[1].ordem.txt" 251 > modjanela.txt
     
-    rede.txt.modjanela.txt
+    modjanela.txt
 
 Segundo, formata-se a expressão gênica temporal obtida com microarray ou outra tecnologia:
 
@@ -128,3 +128,28 @@ Second, format the temporal gene expression obtained from microarray or other te
 Terceiro, traduzir, se necessário, os nomes dos genes para o padrão utilizado na construção da rede (comando `Traduzir.sh`).
 
 Third, translate, if necessary, the names of the genes to the standard used in the network building (`Traduzir.sh` command).
+
+    YLR177W    41.3    33.8    28.5
+    YLR178C    1496    544.7   429.5
+    YLR179C    63.9    133     140.5
+    ...
+
+Ordenar as linhas do arquivo de expressão gênica conforme ordenamento obtido:
+
+Sort the rows of the gene expression file according to ordering:
+
+    OrganizarTabela.sh rede.txt.ordenamento.txt expressao.genes.txt tab > expressao.genes.ord.txt
+    
+    expressao.genes.ord.txt
+
+Finalmente, o transcriptograma:
+
+Finally, the transcriptogram:
+
+    Transcriptograma.sh expressao.genes.ord.txt 251 > transcriptograma.txt
+    
+    transcriptograma.txt
+
+Os arquivos `modjanela.txt` e `transcriptograma.txt` podem ser utilizados em aplicativos de planilha para gerar gráficos - o comando `GerarGrafico.sh` também realiza essa função de forma simplificada. O comando `Transpor.sh` auxilia na transformação de linhas em colunas.
+
+The files `modjanela.txt` and `transcriptograma.txt` can be used in spreadsheet applications to generate graphics - the `GerarGrafico.sh` command also performs this function in a simplified manner. The `Transpor.sh` command assists in transformation from lines to columns.
