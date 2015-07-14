@@ -99,3 +99,9 @@ To generate images (.png) of each ordering (current directory):
     rede.txt.matriz.csv_IMAGENS/CLA/0001/*.png
     rede.txt.matriz.csv.CLA[1].ordem.txt
     rede.txt.matriz.csv.CLA[1].disp.txt
+
+Ordenamento final / Final ordering:
+
+    ConverterNumerosParaNomes.sh "rede.txt.matriz.csv.CLA[1].ordem.txt" "rede.txt.nomes.txt" > rede.txt.ordenamento.txt
+    
+    rede.txt.ordenamento.txt
