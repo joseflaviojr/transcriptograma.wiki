@@ -26,7 +26,7 @@ Mac OS:
 Linux:
 
     echo "export TRANSCRIPTOGRAMA=/usr/local/transcriptograma" >> /etc/bash.bashrc
-    echo "export PATH=$PATH:$TRANSCRIPTOGRAMA" >> /etc/bash.bashrc
+    echo "export PATH=\$PATH:/usr/local/transcriptograma" >> /etc/bash.bashrc
     source /etc/bash.bashrc
 
 Compilar C++ / Compile C++:
