@@ -110,13 +110,15 @@ Ordenamento final / Final ordering:
 
 ##Transcriptograma / Transcriptogram
 
-Primeiro, calcula-se a modularidade por janela do ordenamento escolhido:
+Primeiro, calcula-se as modularidades do ordenamento escolhido:
 
-First, the window modularity is calculated by the chosen ordering:
+First, the modularities are calculated by the chosen ordering:
 
     ModularidadeJanela.sh "rede.txt.matriz.csv" "rede.txt.matriz.csv.CLA[1].ordem.txt" 251 > modjanela.txt
+    ModularidadeDensidade.sh "rede.txt.matriz.csv" "rede.txt.matriz.csv.CLA[1].ordem.txt" 60 > moddensidade.txt
     
     modjanela.txt
+    moddensidade.txt
 
 Segundo, formata-se a expressão gênica temporal obtida com microarray ou outra tecnologia:
 
@@ -152,6 +154,10 @@ Finally, the transcriptogram:
     
     transcriptograma.txt
 
-Os arquivos `modjanela.txt` e `transcriptograma.txt` podem ser utilizados em aplicativos de planilha para gerar gráficos - o comando `GerarGrafico.sh` também realiza essa função de forma simplificada. O comando `Transpor.sh` auxilia na transformação de linhas em colunas.
+O comando `GraficoTranscriptograma.sh` pode ser utilizado para gerar uma representação visual do transcriptograma.
 
-The files `modjanela.txt` and `transcriptograma.txt` can be used in spreadsheet applications to generate graphics - the `GerarGrafico.sh` command also performs this function in a simplified manner. The `Transpor.sh` command assists in transformation from lines to columns.
+The `GraficoTranscriptograma.sh` command can be used to generate a visual representation of the transcriptogram.
+
+    GraficoTranscriptograma.sh modjanela.txt moddensidade.txt transcriptograma.txt "0" transcriptograma.svg
+    
+    transcriptograma.svg
