@@ -52,6 +52,7 @@ Run them without arguments for details.
     GerarGrafico.sh
     GerarImagem.sh
     GerarImagensDeExperimento.sh
+    GraficoTranscriptograma.sh
     Inverter.sh
     MatrizAdjacencias.sh
     ModularidadeDensidade.sh
