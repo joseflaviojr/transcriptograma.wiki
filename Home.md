@@ -45,6 +45,7 @@ Execute-os sem argumentos para obter detalhes.
 
 Run them without arguments for details.
 
+    ColorirModulos.sh
     ConverterNomesParaNumeros.sh
     ConverterNumerosParaNomes.sh
     Estatistica.sh
@@ -53,6 +54,7 @@ Run them without arguments for details.
     GerarImagem.sh
     GerarImagensDeExperimento.sh
     GraficoTranscriptograma.sh
+    Informacao.sh
     Inverter.sh
     MatrizAdjacencias.sh
     ModularidadeDensidade.sh
@@ -155,6 +157,8 @@ Finally, the transcriptogram:
     
     transcriptograma.txt
 
+##Análise / Analysis
+
 O comando `GraficoTranscriptograma.sh` pode ser utilizado para gerar uma representação visual do transcriptograma.
 
 The `GraficoTranscriptograma.sh` command can be used to generate a visual representation of the transcriptogram.
@@ -162,3 +166,31 @@ The `GraficoTranscriptograma.sh` command can be used to generate a visual repres
     GraficoTranscriptograma.sh modjanela.txt moddensidade.txt transcriptograma.txt "0" transcriptograma.svg
     
     transcriptograma.svg
+
+Gerar imagem da modularidade por janela.
+
+Generate image of the window modularity.
+
+    GerarGrafico.sh modjanela.txt area 600 000000 modjanela.png
+    
+    modjanela.png
+
+Colorir a modularidade por janela (definir manualmente as fronteiras modulares).
+
+Coloring the window modularity (manually define the modular boundaries).
+
+    ColorirModulos.sh modjanela.png modjanela_cor.png 442 960 1530...
+    
+    modjanela_cor.png
+
+Enriquecimento funcional através de teste hipergeométrico.
+
+Functional enrichment through hypergeometric test.
+
+    SepararModulosColoridos.sh rede.txt.ordenamento.txt modjanela_cor.png
+    source("EnriquecimentoHs.R")
+    source("HeatmapPvalue.R")
+
+Preferencialmente, `rede.txt.ordenamento.txt` deve estar no formato "Entrez Gene".
+
+Preferably, `rede.txt.ordenamento.txt` must be in the "Entrez Gene" format.
