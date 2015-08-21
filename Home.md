@@ -183,9 +183,9 @@ Coloring the window modularity (manually define the modular boundaries).
     
     modjanela_cor.png
 
-Enriquecimento funcional através de teste hipergeométrico. Preferencialmente, `rede.txt.ordenamento.txt` deve estar no formato "Entrez Gene".
+Enriquecimento funcional dos módulos através de teste hipergeométrico. Preferencialmente, `rede.txt.ordenamento.txt` deve estar no formato "Entrez Gene".
 
-Functional enrichment through hypergeometric test. Preferably, `rede.txt.ordenamento.txt` must be in the "Entrez Gene" format.
+Functional enrichment of the modules through hypergeometric test. Preferably, `rede.txt.ordenamento.txt` must be in the "Entrez Gene" format.
 
     SepararModulosColoridos.sh rede.txt.ordenamento.txt modjanela_cor.png
     
