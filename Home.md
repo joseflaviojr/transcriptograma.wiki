@@ -207,9 +207,9 @@ Run in the R platform.
     modjanela_cor_003.txt.GOHyperGTest.txt
     modjanela_cor_NNN.txt.GOHyperGTest.txt
 
-Executar na plataforma R.
+Gerar heat map do arquivo `p-values.txt`.
 
-Run in the R platform.
+Generate heat map of the `p-values.txt` file.
 
     source("HeatmapPvalue.R")
     
