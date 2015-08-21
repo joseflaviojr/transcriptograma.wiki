@@ -183,14 +183,34 @@ Coloring the window modularity (manually define the modular boundaries).
     
     modjanela_cor.png
 
-Enriquecimento funcional através de teste hipergeométrico.
+Enriquecimento funcional através de teste hipergeométrico. Preferencialmente, `rede.txt.ordenamento.txt` deve estar no formato "Entrez Gene".
 
-Functional enrichment through hypergeometric test.
+Functional enrichment through hypergeometric test. Preferably, `rede.txt.ordenamento.txt` must be in the "Entrez Gene" format.
 
     SepararModulosColoridos.sh rede.txt.ordenamento.txt modjanela_cor.png
-    source("EnriquecimentoHs.R")
+    
+    modjanela_cor_001.txt
+    modjanela_cor_002.txt
+    modjanela_cor_003.txt
+    modjanela_cor_NNN.txt
+
+Executar na plataforma R.
+
+Run in the R platform.
+
+    source("EnriquecimentoHs.R") # Homo sapiens
+    source("EnriquecimentoSc.R") # Saccharomyces cerevisiae
+    
+    p-values.txt
+    modjanela_cor_001.txt.GOHyperGTest.txt
+    modjanela_cor_002.txt.GOHyperGTest.txt
+    modjanela_cor_003.txt.GOHyperGTest.txt
+    modjanela_cor_NNN.txt.GOHyperGTest.txt
+
+Executar na plataforma R.
+
+Run in the R platform.
+
     source("HeatmapPvalue.R")
-
-Preferencialmente, `rede.txt.ordenamento.txt` deve estar no formato "Entrez Gene".
-
-Preferably, `rede.txt.ordenamento.txt` must be in the "Entrez Gene" format.
+    
+    p-values.png
