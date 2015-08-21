@@ -37,7 +37,7 @@ Compilar C++ / Compile C++:
 Compilar Java (opcional) / Compile Java (optional):
 
     cd $TRANSCRIPTOGRAMA/Java
-    gradle jar
+    gradle jarDist
 
 ##Comandos disponíveis / Available commands
 
