@@ -163,9 +163,9 @@ Finally, the transcriptogram:
 
 ##Análise / Analysis
 
-O comando `GraficoTranscriptograma.sh` pode ser utilizado para gerar uma representação visual do transcriptograma.
+O comando `GraficoTranscriptograma.sh` pode ser utilizado para gerar uma representação visual do transcriptograma. Abra o SVG no Google Chrome e clique na imagem para obter a posição do gene correspondente.
 
-The `GraficoTranscriptograma.sh` command can be used to generate a visual representation of the transcriptogram.
+The `GraficoTranscriptograma.sh` command can be used to generate a visual representation of the transcriptogram. Open the SVG in Google Chrome and click in the image to get the position of the corresponding gene.
 
     GraficoTranscriptograma.sh modjanela.txt moddensidade.txt transcriptograma.txt "0" transcriptograma.svg
     
