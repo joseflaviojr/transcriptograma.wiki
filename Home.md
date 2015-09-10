@@ -187,9 +187,9 @@ Coloring the window modularity (manually define the modular boundaries).
     
     modjanela_cor.png
 
-Separação dos genes por módulos.
+Separar genes por módulos.
 
-Separation of genes by modules.
+Separate genes by modules.
 
     SepararModulosColoridos.sh rede.txt.ordenamento.txt modjanela_cor.png
     
