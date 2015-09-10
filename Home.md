@@ -187,9 +187,9 @@ Coloring the window modularity (manually define the modular boundaries).
     
     modjanela_cor.png
 
-Enriquecimento funcional dos módulos através de teste hipergeométrico. Preferencialmente, `rede.txt.ordenamento.txt` deve estar no formato "Entrez Gene".
+Separação dos genes por módulos.
 
-Functional enrichment of the modules through hypergeometric test. Preferably, `rede.txt.ordenamento.txt` must be in the "Entrez Gene" format.
+Separation of genes by modules.
 
     SepararModulosColoridos.sh rede.txt.ordenamento.txt modjanela_cor.png
     
@@ -198,23 +198,32 @@ Functional enrichment of the modules through hypergeometric test. Preferably, `r
     modjanela_cor_003.txt
     modjanela_cor_NNN.txt
 
-Executar na plataforma R.
+Enriquecimento funcional dos módulos através de teste hipergeométrico - Gene Ontology/Term Enrichment Service. Preferencialmente, `rede.txt.ordenamento.txt` deve estar no formato "Entrez Gene".
 
-Run in the R platform.
+Functional enrichment of the modules through hypergeometric test - Gene Ontology/Term Enrichment Service. Preferably, `rede.txt.ordenamento.txt` must be in the "Entrez Gene" format.
 
-    source("EnriquecimentoHs.R") # Homo sapiens
-    source("EnriquecimentoSc.R") # Saccharomyces cerevisiae
+    Enriquecer.sh Hs BP GO_BP.txt modjanela_cor_001.txt modjanela_cor_NNN.txt
+    Enriquecer.sh Hs MF GO_MF.txt modjanela_cor_001.txt modjanela_cor_NNN.txt
+    Enriquecer.sh Hs CC GO_CC.txt modjanela_cor_001.txt modjanela_cor_NNN.txt
     
-    p-values.txt
-    modjanela_cor_001.txt.GOHyperGTest.txt
-    modjanela_cor_002.txt.GOHyperGTest.txt
-    modjanela_cor_003.txt.GOHyperGTest.txt
-    modjanela_cor_NNN.txt.GOHyperGTest.txt
+    GO_BP.txt
+    GO_MF.txt
+    GO_CC.txt
+    modjanela_cor_001.txt.GO-BP.txt
+    modjanela_cor_001.txt.GO-MF.txt
+    modjanela_cor_001.txt.GO-CC.txt
+    modjanela_cor_NNN.txt.GO-BP.txt
+    modjanela_cor_NNN.txt.GO-MF.txt
+    modjanela_cor_NNN.txt.GO-CC.txt
 
-Gerar heat map do arquivo `p-values.txt`.
+Gerar heat map dos arquivos `GO_*.txt`.
 
-Generate heat map of the `p-values.txt` file.
+Generate heat map of the `GO_*.txt` files.
 
-    source("HeatmapPvalue.R")
+    Heatmap.sh GO_BP.txt M 50
+    Heatmap.sh GO_MF.txt M 50
+    Heatmap.sh GO_CC.txt M 50
     
-    p-values.png
+    GO_BP.png
+    GO_MF.png
+    GO_CC.png
