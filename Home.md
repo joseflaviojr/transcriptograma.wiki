@@ -6,6 +6,10 @@ Tools for building and study of transcriptograms.
 
 **Reference:** _Rybarczyk-Filho, J. L. L., Castro, M. A., Dalmolin, R. J., Moreira, J. C., Brunnet, L. G., and de Almeida, R. M. (2011). Towards a genome-wide transcriptogram: the Saccharomyces cerevisiae case. Nucleic acids research, 39(8):3005–3016._
 
+##Exemplo / Example
+
+![Exemplo](https://raw.githubusercontent.com/joseflaviojr/transcriptograma/master/Exemplo.png)
+
 ##Instalação / Installation
 
 Download das ferramentas:
