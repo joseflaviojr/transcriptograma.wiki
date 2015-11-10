@@ -50,14 +50,19 @@ Execute-os sem argumentos para obter detalhes.
 Run them without arguments for details.
 
     ColorirModulos.sh
+    ConverterGenes.sh
     ConverterNomesParaNumeros.sh
     ConverterNumerosParaNomes.sh
+    DEG.sh
+    Enriquecer.sh
     Estatistica.sh
     Experimento.sh
+    Fronteiras.sh
     GerarGrafico.sh
     GerarImagem.sh
     GerarImagensDeExperimento.sh
     GraficoTranscriptograma.sh
+    Heatmap.sh
     Informacao.sh
     Inverter.sh
     MatrizAdjacencias.sh
@@ -179,11 +184,11 @@ Generate image of the window modularity.
     
     modjanela.png
 
-Colorir a modularidade por janela (definir manualmente as fronteiras modulares).
+Colorir a modularidade por janela.
 
-Coloring the window modularity (manually define the modular boundaries).
+Coloring the window modularity.
 
-    ColorirModulos.sh modjanela.png modjanela_cor.png 442 960 1530...
+    Fronteiras.sh modjanela.txt 50 6 | ColorirModulos.sh modjanela.png modjanela_cor.png
     
     modjanela_cor.png
 
