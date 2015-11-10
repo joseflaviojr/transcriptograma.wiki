@@ -184,9 +184,9 @@ Generate image of the window modularity.
     
     modjanela.png
 
-Colorir a modularidade por janela.
+Identificar e colorir os módulos.
 
-Coloring the window modularity.
+Identify and color the modules.
 
     Fronteiras.sh modjanela.txt 50 6 | ColorirModulos.sh modjanela.png modjanela_cor.png
     
