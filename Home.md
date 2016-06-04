@@ -10,7 +10,7 @@ Authors:
 
 ##Caso de Uso / Use Case
 
-[Presentation](https://github.com/joseflaviojr/transcriptograma/raw/master/UseCase-Leukemia/Presentation.pdf)
+[Presentation step by step using this tool.](https://github.com/joseflaviojr/transcriptograma/raw/master/UseCase-Leukemia/Presentation.pdf)
 
 ![Leukemia](https://raw.githubusercontent.com/joseflaviojr/transcriptograma/master/UseCase-Leukemia/Chart_Average_Patients.png)
 
