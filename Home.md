@@ -4,7 +4,9 @@ Ferramentas para construção e estudo de transcriptogramas.
 
 Tools for building and study of transcriptograms.
 
-**Reference:** _Rybarczyk-Filho, J. L. L., Castro, M. A., Dalmolin, R. J., Moreira, J. C., Brunnet, L. G., and de Almeida, R. M. (2011). Towards a genome-wide transcriptogram: the Saccharomyces cerevisiae case. Nucleic acids research, 39(8):3005–3016._
+Authors:
+* José Flávio de Souza Dias Júnior - joseflaviojr@gmail.com
+* Ronnie Alves - alvesrco@gmail.com
 
 ##Caso de Uso / Use Case
 
