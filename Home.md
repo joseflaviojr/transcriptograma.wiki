@@ -26,6 +26,20 @@ In classical transcriptome data analysis genes are clustered either by their co-
 
 ![Pipeline](https://raw.githubusercontent.com/joseflaviojr/transcriptograma/master/Pipeline.png)
 
+Pipeline for Transcriptograms data analysis.
+
+**(a)** The graph that representing the PPI network is transformed into an adjacency matrix.
+
+**(b)** The adjacency matrix is optimally adjusted by a seriation algorithm (CFM or Claritate).
+
+**(c)** The seriation is extracted from the adjacency matrix.
+
+**(d)** The window modularity is calculated based on network seriation and its modules are evidenced by the peaks.
+
+**(e)** The expression data (RNA-Seq or Microarray) are adjusted along the window modularity, resulting in the Transcriptogram.
+
+**(f)** A module-based analysis for evaluating differential genome-wide expression profiles.
+
 ## Use Case
 
 [Presentation step by step using this tool.](https://github.com/joseflaviojr/transcriptograma/raw/master/UseCase-Leukemia/Presentation.pdf)
