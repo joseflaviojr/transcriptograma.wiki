@@ -1,27 +1,43 @@
-#Ferramentas para Transcriptograma / Tools for Transcriptogram
+# TGRAMs
 
-Ferramentas para construção e estudo de transcriptogramas.
-
-Tools for building and study of transcriptograms.
+Tools for Transcriptograms Analysis and Visualization
 
 Authors:
 * José Flávio de Souza Dias Júnior - joseflaviojr@gmail.com
 * Ronnie Alves - alvesrco@gmail.com
 
-##Caso de Uso / Use Case
+## What are transcriptograms?
+
+Transcriptograms are gene expression profiles projected along an optimal seriation/clustering of a protein-protein interaction (PPI) network.
+
+Transcriptograms were introduced by [Rybarczyk-filho et al. (2011)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3082889/). So, a new gene expression analysis and a method called Cost Function Method (CFM) was presented to build transcriptograms. CFM defines a mathematical metric that correlates the distance between two genes on the list with their mutual influence regarding the PPI network used as reference. 
+
+Transcriptograms are independently of the profilling protocol and, this is due to the fact that seriation identifies network modules directly over the PPI to further explore gene expression profiles, by the projection of gene expression over the corresponding network modularity.
+
+## What is the main contribution regarding classical gene expression analysis?
+
+In classical transcriptome data analysis genes are clustered either by their co-expression, or co-variation in time, assuming that these cluster definitions are closed linked to the stage the cell is going through or on the protocol used to assessed sample(s).
+
+**The cluster solution given by transcriptograms is independent from the specific stage the cells are at a given time, or the protocol used to produce the transcriptomes.** The gene rank, inferred through seriation, correlates the distance between any pair of genes in the cluster with the probability that they interact (based on the reference PPI).  
+
+**Seriation is the most costly part of building transcriptograms. We provide a new method called Claritate, which explores a spatial-efficient graph partition method for clustering the reference PPI.**
+
+## Pipeline
+
+![Pipeline](https://raw.githubusercontent.com/joseflaviojr/transcriptograma/master/Pipeline.png)
+
+## Use Case
 
 [Presentation step by step using this tool.](https://github.com/joseflaviojr/transcriptograma/raw/master/UseCase-Leukemia/Presentation.pdf)
 
 ![Leukemia](https://raw.githubusercontent.com/joseflaviojr/transcriptograma/master/UseCase-Leukemia/Chart_Average_Patients.png)
 
-##Instalação / Installation
+## Installation
 
 Download:
 
     cd /usr/local
     git clone https://github.com/joseflaviojr/transcriptograma.git
-
-Definir variável de ambiente TRANSCRIPTOGRAMA.
 
 Set TRANSCRIPTOGRAMA environment variable.
 
@@ -37,19 +53,17 @@ Linux:
     echo "export PATH=\$PATH:/usr/local/transcriptograma" >> /etc/bash.bashrc
     source /etc/bash.bashrc
 
-Compilar C++ / Compile C++:
+Compile C++:
 
     cd $TRANSCRIPTOGRAMA
     make
 
-Compilar Java (opcional) / Compile Java (optional):
+Compile Java (optional):
 
     cd $TRANSCRIPTOGRAMA/Java
     gradle clean build
 
-##Comandos disponíveis / Available commands
-
-Execute-os sem argumentos para obter detalhes.
+## Available commands
 
 Run them without arguments for details.
 
