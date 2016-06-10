@@ -48,6 +48,13 @@ Pipeline for Transcriptograms data analysis.
 
 ## Installation
 
+Prequisites:
+
+* JavaSE SDK >= 6
+* R >= 3.2.3
+* C++ Compiler and GNU Make
+* SVG interactive viewer, as the Google Chrome
+
 Download:
 
     cd /usr/local
