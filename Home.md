@@ -5,6 +5,7 @@ Tools for Transcriptograms Analysis and Visualization
 Authors:
 * José Flávio de Souza Dias Júnior - joseflaviojr@gmail.com
 * Ronnie Alves - alvesrco@gmail.com
+* Thérèse Commes - therese.commes@gmail.com
 
 ## What are transcriptograms?
 
@@ -43,6 +44,9 @@ Pipeline for Transcriptograms data analysis.
 ## Use Case
 
 [Presentation step by step using this tool.](https://github.com/joseflaviojr/transcriptograma/raw/master/UseCase-Leukemia/Presentation.pdf)
+
+## Reference
+-JUNIOR, J.F.D.; ALVES, R.; COMMES, T. A module-based approach for evaluating differential genome-wide expression profiles. In the 5th Brazilian Conference on Intelligent System (BRACIS). Recife, PE, Brazil, October 9-12, 2016.
 
 [Click here to access all data and commands.](https://github.com/joseflaviojr/transcriptograma/tree/master/UseCase-Leukemia)
 
