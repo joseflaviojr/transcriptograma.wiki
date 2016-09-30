@@ -50,7 +50,7 @@ Pipeline for Transcriptograms data analysis.
 ![Leukemia](https://raw.githubusercontent.com/joseflaviojr/transcriptograma/master/UseCase-Leukemia/Chart_Average_Patients.png)
 
 ## Reference
-JUNIOR, J.F.D.; ALVES, R.; COMMES, T. A module-based approach for evaluating differential genome-wide expression profiles. In the 5th Brazilian Conference on Intelligent System [BRACIS](http://cin.ufpe.br/%7Ebracis2016/). Recife, PE, Brazil, October 9-12, 2016.
+JUNIOR, J.F.D.; ALVES, R.; COMMES, T. A module-based approach for evaluating differential genome-wide expression profiles. In the 5th Brazilian Conference on Intelligent System ([BRACIS](http://cin.ufpe.br/%7Ebracis2016/)). Recife, PE, Brazil, October 9-12, 2016.
 
 ## Installation
 
