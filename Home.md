@@ -63,32 +63,42 @@ Prequisites:
 
 Download:
 
-    cd /usr/local
-    git clone https://github.com/joseflaviojr/transcriptograma.git
+```shell
+cd /usr/local
+git clone https://github.com/joseflaviojr/transcriptograma.git
+```
 
 Set TRANSCRIPTOGRAMA environment variable.
 
 Mac OS:
 
-    echo "export TRANSCRIPTOGRAMA=/usr/local/transcriptograma" >> /etc/bashrc
-    source /etc/bashrc
-    echo "$TRANSCRIPTOGRAMA" >> /etc/paths
+```shell
+echo "export TRANSCRIPTOGRAMA=/usr/local/transcriptograma" >> ~/.bash_profile
+echo "export PATH=\$PATH:/usr/local/transcriptograma" >> ~/.bash_profile
+source ~/.bash_profile
+```
 
 Linux:
 
-    echo "export TRANSCRIPTOGRAMA=/usr/local/transcriptograma" >> /etc/bash.bashrc
-    echo "export PATH=\$PATH:/usr/local/transcriptograma" >> /etc/bash.bashrc
-    source /etc/bash.bashrc
+```shell
+echo "export TRANSCRIPTOGRAMA=/usr/local/transcriptograma" >> /etc/bash.bashrc
+echo "export PATH=\$PATH:/usr/local/transcriptograma" >> /etc/bash.bashrc
+source /etc/bash.bashrc
+```
 
 Compile C++:
 
-    cd $TRANSCRIPTOGRAMA
-    make
+```shell
+cd $TRANSCRIPTOGRAMA
+make
+```
 
 Compile Java (optional):
 
-    cd $TRANSCRIPTOGRAMA/Java
-    gradle clean build
+```shell
+cd $TRANSCRIPTOGRAMA/Java
+gradle clean build
+```
 
 ## Available commands
 
