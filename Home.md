@@ -7,6 +7,10 @@ Authors:
 * Ronnie Alves - alvesrco@gmail.com
 * Thérèse Commes - therese.commes@gmail.com
 
+## Reference
+
+JUNIOR, J.F.D.; ALVES, R.; COMMES, T. [A module-based approach for evaluating differential genome-wide expression profiles](https://doi.org/10.1109/BRACIS.2016.069). In the 5th Brazilian Conference on Intelligent System ([BRACIS](http://cin.ufpe.br/%7Ebracis2016/)). Recife, PE, Brazil, October 9-12, 2016.
+
 ## What are transcriptograms?
 
 Transcriptograms are gene expression profiles projected along an optimal seriation/clustering of a protein-protein interaction (PPI) network.
@@ -48,9 +52,6 @@ Pipeline for Transcriptograms data analysis.
 [Click here to access all data and commands.](https://github.com/joseflaviojr/transcriptograma/tree/master/UseCase-Leukemia)
 
 ![Leukemia](https://raw.githubusercontent.com/joseflaviojr/transcriptograma/master/UseCase-Leukemia/Chart_Average_Patients.png)
-
-## Reference
-JUNIOR, J.F.D.; ALVES, R.; COMMES, T. [A module-based approach for evaluating differential genome-wide expression profiles](https://doi.org/10.1109/BRACIS.2016.069). In the 5th Brazilian Conference on Intelligent System ([BRACIS](http://cin.ufpe.br/%7Ebracis2016/)). Recife, PE, Brazil, October 9-12, 2016.
 
 ## Installation
 
