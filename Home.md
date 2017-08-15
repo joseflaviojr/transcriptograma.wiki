@@ -9,7 +9,7 @@ Authors:
 
 ## Reference
 
-JUNIOR, J.F.D.; ALVES, R.; COMMES, T. [A module-based approach for evaluating differential genome-wide expression profiles](https://doi.org/10.1109/BRACIS.2016.069). In the 5th Brazilian Conference on Intelligent System ([BRACIS](http://cin.ufpe.br/%7Ebracis2016/)). Recife, PE, Brazil, October 9-12, 2016.
+DIAS JÚNIOR, J.F.S.; ALVES, R.; COMMES, T. [A module-based approach for evaluating differential genome-wide expression profiles](https://doi.org/10.1109/BRACIS.2016.069). In the 5th Brazilian Conference on Intelligent System ([BRACIS](http://cin.ufpe.br/%7Ebracis2016/)). Recife, PE, Brazil, October 9-12, 2016.
 
 ## What are transcriptograms?
 
