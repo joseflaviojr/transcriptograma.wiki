@@ -1,8 +1,16 @@
-# TGRAMs
+# Transcriptograma
 
-Tools for Transcriptograms Analysis and Visualization
+*Ferramentas para estudo e pesquisa de transcriptogramas.*
 
-Authors:
+Tools for studying and researching transcriptograms.
+
+**Note:** This project is characterized as a transcriptogram laboratory. There is no intention to launch a product.
+
+Products derived from this project:
+
+* [transmod](https://github.com/joseflaviojr/transmod)
+
+**Contributors:**
 * José Flávio de Souza Dias Júnior - joseflaviojr@gmail.com
 * Ronnie Alves - alvesrco@gmail.com
 * Thérèse Commes - therese.commes@gmail.com
@@ -31,7 +39,7 @@ In classical transcriptome data analysis genes are clustered either by their co-
 
 ![Pipeline](https://raw.githubusercontent.com/joseflaviojr/transcriptograma/master/Pipeline.png)
 
-Pipeline for Transcriptograms data analysis.
+Pipeline for transcriptograms data analysis.
 
 **(a)** The graph that representing the PPI network is transformed into an adjacency matrix.
 
@@ -41,13 +49,13 @@ Pipeline for Transcriptograms data analysis.
 
 **(d)** The window modularity is calculated based on network seriation and its modules are evidenced by the peaks.
 
-**(e)** The expression data (RNA-Seq or Microarray) are adjusted along the window modularity, resulting in the Transcriptogram.
+**(e)** The expression data (RNA-Seq or Microarray) are adjusted along the window modularity, resulting in the transcriptogram.
 
 **(f)** A module-based analysis for evaluating differential genome-wide expression profiles.
 
 ## Use Case
 
-[Presentation step by step using this tool.](https://github.com/joseflaviojr/transcriptograma/raw/master/UseCase-Leukemia/Presentation.pdf)
+[Presentation step by step using this tools.](https://github.com/joseflaviojr/transcriptograma/raw/master/UseCase-Leukemia/Presentation.pdf)
 
 [Click here to access all data and commands.](https://github.com/joseflaviojr/transcriptograma/tree/master/UseCase-Leukemia)
 
@@ -103,7 +111,7 @@ gradle clean build
 
 ## Available commands
 
-Run them without arguments for details.
+Run them without arguments for details:
 
     ColorirModulos.sh
     ConverterGenes.sh
